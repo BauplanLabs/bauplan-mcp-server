@@ -10,7 +10,7 @@ A Model Context Protocol (MCP) server that gives AI assistants (Claude Code, Cla
 
 ## Overview
 
-This repository contains the Bauplan MCP Server — a Model Context Protocol server that gives AI assistants access to Bauplan lakehouse operations. A blog post with context and background [is available here](https://www.bauplanlabs.com/post/bauplans-mcp-server).
+This repository contains the Bauplan MCP Server — a Model Context Protocol server that gives AI assistants access to Bauplan lakehouse operations. A blog post with context and background [is available here](https://bauplan.com/post/bauplans-mcp-server).
 
 > [!TIP]
 > **Looking for the best local AI setup with Bauplan?** Check out **[BauplanLabs/bauplan-skills](https://github.com/BauplanLabs/bauplan-skills)** — it includes agent playbooks (`CLAUDE.md`), skills, and everything you need to get AI coding assistants working with Bauplan via CLI and SDK, without running an MCP server.
